@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --shadow-custom1: 0px 8px 15px 0px #1414141f;
+  --shadow-custom2: 0px 0px 4px 0px #1414141a;
+  --color-primary: #ffce22;
+  --color-primary-active: #ffd84d;
+  --color-gray-active: #eeeeee;
+  --color-gray-border: #bdbdbd;
+  --color-blue-press: #5087f8;
+  --color-primary-foreground: #1f2128;
+  --color-gray-main: #cdcdcd;
+}
+@layer utilities {
+  .shadow-custom1 {
+    box-shadow: var(--shadow-custom1);
+  }
+  .shadow-custom2 {
+    box-shadow: var(--shadow-custom2);
+  }
+}
